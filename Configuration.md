@@ -1,0 +1,21 @@
+`# Required settings for server connection.
+hostname=<IP ADDRESS>
+username=
+password=<PASSWORD>
+port=<PORT: Default 8081>
+type=telnet
+timeout=5000
+
+# Flavor text for blood moon notifications
+blood-moon-alert=true
+blood-moon-night=The blood moon is rising.
+blood-moon-warning=A horde is starting to gather.
+blood-moon-start=The horde has arrived at your location.
+blood-moon-end=The blood moon wanes, the horde disapates.
+# Hour(s) before blood moon to warn.
+blood-moon-warning-time=1
+blood-moon-show-recap=true
+
+# Server config settings.
+night-start=22
+night-end=4`
